@@ -1,5 +1,7 @@
 # BikerBear 🐻🚲
 
+![BikerBear — a brown bear cycling on a blue comfort hybrid bicycle, with an orange topographic background](assets/branding/bikerbear-header.png)
+
 ### Two wheels. One bear. Endless roads.
 
 **Every road has a story. Let BikerBear map it.**
