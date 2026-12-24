@@ -1,10 +1,25 @@
-# BikerBear 🐻🚲
+<div align="center">
 
-![BikerBear — a brown bear cycling on a blue comfort hybrid bicycle, with an orange topographic background](assets/branding/bikerbear-header.png)
+<img src="assets/branding/bikerbear-header.png" alt="BikerBear — Two wheels. One bear. Endless roads." width="100%">
 
-### Two wheels. One bear. Endless roads.
+<h1>BikerBear 🐻🚲</h1>
 
-**Every road has a story. Let BikerBear map it.**
+<p><strong>Every road has a story. Let BikerBear map it.</strong></p>
+
+<a href="#the-bikerbear-experience"><img alt="Explore BikerBear" src="https://img.shields.io/badge/EXPLORE_BIKERBEAR-234B38?style=for-the-badge&logo=openstreetmap&logoColor=white"></a>
+<a href="#first-adventures"><img alt="First Adventures" src="https://img.shields.io/badge/FIRST_ADVENTURES-C36B28?style=for-the-badge&logo=komoot&logoColor=white"></a>
+<a href="#development-roadmap"><img alt="Development Roadmap" src="https://img.shields.io/badge/ROADMAP-76513A?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/Sukonik/bikerbear/issues"><img alt="Ideas and Feedback" src="https://img.shields.io/badge/IDEAS_%26_FEEDBACK-425F72?style=for-the-badge&logo=github&logoColor=white"></a>
+
+<a href="#development-roadmap"><img alt="Status: Pre-alpha" src="https://img.shields.io/badge/STATUS-PRE--ALPHA-234B38?style=flat-square&labelColor=76513A"></a>
+<a href="LICENSE"><img alt="License: MPL 2.0" src="https://img.shields.io/badge/LICENSE-MPL_2.0-234B38?style=flat-square&labelColor=76513A"></a>
+<a href="https://github.com/Sukonik/bikerbear"><img alt="Public open-source repository" src="https://img.shields.io/badge/OPEN_SOURCE-PUBLIC-C36B28?style=flat-square&labelColor=76513A"></a>
+
+<h3>Two wheels. One bear. Endless roads.</h3>
+
+</div>
+
+---
 
 BikerBear is an open-source, cycling-first mapping, route simulation and visual storytelling project. Follow an adventurous brown bear on his hybrid bicycle as he explores coastal roads, city greenways, mountain passes, bike trails and extraordinary destinations around the world.
 
